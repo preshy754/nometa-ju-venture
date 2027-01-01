@@ -32,3 +32,13 @@ input{width:100%;padding:15px;border:1px solid #e3d9c8;border-radius:13px;font-s
 .float::after{content:"WA";font-size:14px;font-weight:bold}
 footer{background:#0b2e1f;color:#fff;text-align:center;padding:30px 18px}
 @media(min-width:800px){.hero h1{font-size:52px}.hero img{height:420px}.grid{grid-template-columns:1fr 1fr}.card{grid-template-columns:165px 1fr}.cats img{height:150px}}
+@media(max-width:600px){
+.hero{padding:16px;gap:12px}
+.hero h1{font-size:26px}
+.hero p{font-size:13px}
+.hero img{height:175px}
+.hero small{font-size:9px}
+.trust{font-size:11px;gap:12px;padding:9px 8px}
+.cats{padding:14px 16px}
+.cats img{height:70px}
+}
