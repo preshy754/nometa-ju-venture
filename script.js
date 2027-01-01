@@ -22,8 +22,7 @@ let cat="All";
 const cats=["All",...new Set(products.map(p=>p[2]))];
 const filters=document.getElementById("filters"),grid=document.getElementById("grid"),search=document.getElementById("search");
 
-document.body.insertAdjacentHTML("beforeend",
-`<a class="float" href="https://wa.me/${WA}?text=${encodeURIComponent('Hello Nometa Ju Venture, I need help choosing a product')}">Chat on WhatsApp</a>`);
+
 filters.innerHTML=cats.map(c=>`<button onclick="setCat('${c}',this)" class="${c=='All'?'active':''}">${c}</button>`).join("");
 function setCat(c,b){cat=c;document.querySelectorAll(".filters button").forEach(x=>x.classList.toggle("active",x.textContent==c));render();document.querySelector("main").scrollIntoView({behavior:"smooth"})}
 function render(){const q=search.value.toLowerCase();
@@ -35,6 +34,7 @@ grid.innerHTML=list.length?list.map(p=>`
 <a class="order" href="https://wa.me/${WA}?text=${encodeURIComponent('Hello Nometa Ju Venture, I want to order '+p[0]+' - ₦'+p[1].toLocaleString())}">Order on WhatsApp</a>
 </div></div>`).join(""):`<div class="empty"><h3>No product found</h3><p>Try another search, or chat us on WhatsApp.</p></div>`}
 search.oninput=render;render();
+
 
 
 
