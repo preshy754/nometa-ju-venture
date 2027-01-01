@@ -61,3 +61,7 @@ nav a{font-size:13px;padding:8px 12px}
 .shop-btn{display:inline-block;margin-top:14px;background:#0b3d28;color:#fff;text-decoration:none;padding:11px 18px;border-radius:30px;font-weight:bold;font-size:14px}
 .cats button{font-size:11px;white-space:nowrap}
 html{scroll-behavior:smooth}
+.info{max-width:1100px;margin:0 auto 35px;padding:24px 18px;background:#fff;border:1px solid #eee3d0;border-radius:16px;text-align:center}
+.info h2{font-family:Georgia,serif;font-weight:normal;margin:0 0 10px}
+.info p{color:#555;line-height:1.6}
+@media(max-width:600px){.info{margin:0 16px 30px}}

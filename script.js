@@ -1,4 +1,4 @@
-﻿const WA="2348000000000";
+﻿const WA="2348066293372";
 const BEST=["Double Root Coffee","Weight Loss Combo","Gluta Glow Sparkle","Maca Combo"];
 const products=[
 ["Double Root Coffee",15000,"Men","double-root.jpg","Herbal coffee for men's energy and vitality."],
@@ -34,6 +34,7 @@ grid.innerHTML=list.length?list.map(p=>`
 <a class="order" href="https://wa.me/${WA}?text=${encodeURIComponent('Hello Nometa Ju Venture, I want to order '+p[0]+' - ₦'+p[1].toLocaleString())}">Order on WhatsApp</a>
 </div></div>`).join(""):`<div class="empty"><h3>No product found</h3><p>Try another search, or chat us on WhatsApp.</p></div>`}
 search.oninput=render;render();
+
 
 
 
