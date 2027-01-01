@@ -1,3 +1,4 @@
+const escHtml=v=>String(v).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
 ﻿const WA="2348066293372";
 const BEST=["Double Root Coffee","Weight Loss Combo","Gluta Glow Sparkle","Maca Combo"];
 const products=[
@@ -23,13 +24,13 @@ const cats=["All",...new Set(products.map(p=>p[2]))];
 const filters=document.getElementById("filters"),grid=document.getElementById("grid"),search=document.getElementById("search");
 
 
-filters.innerHTML=cats.map(c=>`<button onclick="setCat('${c}',this)" class="${c=='All'?'active':''}">${c}</button>`).join("");
+filters.innerHTML=cats.map(c=>`<button data-cat="${escHtml(c)}" onclick="setCat(this.dataset.cat,this)" class="${c=='All'?'active':''}">${escHtml(c)}</button>`).join("");
 function setCat(c,b){cat=c;document.querySelectorAll(".filters button").forEach(x=>x.classList.toggle("active",x.textContent==c));render();document.querySelector("main").scrollIntoView({behavior:"smooth"})}
 function render(){const q=search.value.toLowerCase();
 const list=products.filter(p=>(cat=="All"||p[2]==cat)&&p[0].toLowerCase().includes(q));list.sort((a,b)=>BEST.includes(b[0])-BEST.includes(a[0]));
 grid.innerHTML=list.length?list.map(p=>`
-<div class="card">${p[0]=="Stretch Marks Oil"?'<span class="badge restock">RESTOCKED</span>':BEST.includes(p[0])?'<span class="badge">BEST SELLER</span>':''}<img src="images/${p[3]}"><div class="body">
-<span class="cat">${p[2]}</span><h3>${p[0]}</h3><p class="desc">${p[4]}</p>
+<div class="card">${p[0]=="Stretch Marks Oil"?'<span class="badge restock">RESTOCKED</span>':BEST.includes(p[0])?'<span class="badge">BEST SELLER</span>':''}<img src="images/${escHtml(p[3])}"><div class="body">
+<span class="cat">${escHtml(p[2])}</span><h3>${escHtml(p[0])}</h3><p class="desc">${escHtml(p[4])}</p>
 <div class="price">₦${p[1].toLocaleString()}</div>
 <a class="order" href="https://wa.me/${WA}?text=${encodeURIComponent('Hello Nometa Ju Venture, I want to order '+p[0]+' - ₦'+p[1].toLocaleString())}">Order on WhatsApp</a>
 </div></div>`).join(""):`<div class="empty"><h3>No product found</h3><p>Try another search, or chat us on WhatsApp.</p></div>`}
