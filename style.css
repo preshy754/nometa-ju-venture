@@ -71,3 +71,11 @@ main{padding-top:4px}
 .hero .trust span{background:#ffffff22;color:#fff;border-color:#ffffff55;backdrop-filter:blur(6px)}
 @media(min-width:800px){.hero{display:block}.hero div{text-align:center;padding:90px 24px;max-width:760px;margin:auto}}
 @media(max-width:600px){.hero div{padding:42px 20px}.hero h1{font-size:34px}}
+.hero img{filter:blur(1px) brightness(.68);transform:scale(1.03)}
+@media(max-width:600px){
+.hero div{padding:28px 20px}
+.hero h1{font-size:28px;margin:8px 0}
+.hero p{font-size:14px}
+.hero .trust{margin-top:12px}
+.hero .trust span{font-size:10px;padding:6px 7px}
+}
