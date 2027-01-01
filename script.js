@@ -36,3 +36,4 @@ grid.innerHTML=list.length?list.map(p=>`
 </div></div>`).join(""):`<div class="empty"><h3>No product found</h3><p>Try another search, or chat us on WhatsApp.</p></div>`}
 search.oninput=render;render();
 
+
