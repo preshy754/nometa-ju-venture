@@ -62,3 +62,12 @@ main{padding-top:4px}
 .float{width:56px;height:56px;padding:0;display:flex;align-items:center;justify-content:center;font-size:0;border-radius:50%}
 .float::after{content:"WA";font-size:15px;font-weight:bold}
 }
+.hero{position:relative;overflow:hidden;background:#0b2e1f}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(3px) brightness(.55);transform:scale(1.08)}
+.hero div{position:relative;z-index:2;color:#fff;text-align:center;padding:52px 24px}
+.hero small{color:#e8c87a}
+.hero p{color:#f2f2f2}
+.hero .trust{justify-content:center}
+.hero .trust span{background:#ffffff22;color:#fff;border-color:#ffffff55;backdrop-filter:blur(6px)}
+@media(min-width:800px){.hero{display:block}.hero div{text-align:center;padding:90px 24px;max-width:760px;margin:auto}}
+@media(max-width:600px){.hero div{padding:42px 20px}.hero h1{font-size:34px}}
