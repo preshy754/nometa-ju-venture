@@ -58,3 +58,6 @@ nav{padding:12px 14px}
 nav strong{font-size:16px}
 nav span{padding:5px 9px}
 nav a{font-size:13px;padding:8px 12px}
+.shop-btn{display:inline-block;margin-top:14px;background:#0b3d28;color:#fff;text-decoration:none;padding:11px 18px;border-radius:30px;font-weight:bold;font-size:14px}
+.cats button{font-size:11px;white-space:nowrap}
+html{scroll-behavior:smooth}
