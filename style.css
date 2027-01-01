@@ -52,3 +52,5 @@ footer{background:#0b2e1f;color:#fff;text-align:center;padding:30px 18px}
 .cats{padding:14px 16px}
 .cats img{height:70px}
 }
+nav strong{font-size:19px;white-space:nowrap}
+nav a{padding:9px 14px}
